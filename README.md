@@ -2,7 +2,7 @@
 
 > **Ticket and event platform—made by the community, for the community.**  
 > *Based in Brussels, built with ethics, privacy, and local support at its core.*
-
+**[cymatix.be](https://cymatix.be)**
 ---
 
 ## Overview
